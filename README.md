@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <p align="center"><img src="images/devops_exercises.png"/></p>
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE
@@ -4149,6 +4148,3 @@ Logos credits can be found [here](credits.md)
 ## License
 
 [![License: CC BY-NC-ND 3.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%203.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/3.0/)
-=======
-# Devops_Academy
->>>>>>> 0faeedb68da5b3d36728a696567777a6b0824d06
